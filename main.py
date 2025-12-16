@@ -15,6 +15,7 @@ def main():
             PATH_TO_MD_FILES,
             API_URL,
             PARAMETER_UUID_PROCESSING,
+            TRANSFORMATION_TO_ECH0271,
             PARAMETER_GROUP,
             PARAMETER_VALIDATION,
             PARAMETER_PUBLICATION,

@@ -16,6 +16,7 @@ def upload_md(
     PATH_TO_MD_FILES,
     API_URL,
     PARAMETER_UUID_PROCESSING,
+    TRANSFORMATION_TO_ECH0271,
     PARAMETER_GROUP,
     PARAMETER_VALIDATION,
     PARAMETER_PUBLICATION,
@@ -71,6 +72,7 @@ def upload_md(
                     params={
                         'metadataType': 'METADATA',
                         'uuidProcessing': PARAMETER_UUID_PROCESSING,
+                        'transformation': TRANSFORMATION_TO_ECH0271,
                         'group': PARAMETER_GROUP,
                         'rejectIfInvalid': PARAMETER_VALIDATION,
                         'publishToAll': PARAMETER_PUBLICATION,

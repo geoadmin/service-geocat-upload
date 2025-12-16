@@ -107,3 +107,9 @@ Script adapted and automated for geocat.ch by swisstopo.
 - The script will process all `.xml` and `.zip` files in the target folder.
 - For MEF files, validation and publication are controlled by the parameters in `config.py`.
 - Make sure your user has the necessary permissions on the target group.
+
+- **Transformation (from iso19139.che to eCH-0271 only)**: To convert metadata from `iso19139.che` to `eCH-0271`, set `TRANSFORMATION` in `.env`:
+  ```ini
+  TRANSFORMATION=schema:iso19115-3.2018.che:convert/fromISO19139.che
+  ```
+  Leave empty if not needed (default).

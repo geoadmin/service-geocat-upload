@@ -17,9 +17,10 @@ def main():
             PARAMETER_UUID_PROCESSING,
             TRANSFORMATION_TO_ECH0271,
             PARAMETER_GROUP,
+            ASSIGN_TO_CATALOG,
             PARAMETER_VALIDATION,
             PARAMETER_PUBLICATION,
-            # UPDATE_DATE_STAMP,
+            UPDATE_DATE_STAMP,
             PROXY_HTTP,
             PROXY_HTTPS
         )

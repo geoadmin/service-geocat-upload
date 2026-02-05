@@ -167,7 +167,7 @@ def main():
         prod_session = create_authenticated_session(
             PROD_API_URL,
             config.GEOCAT_USERNAME,
-            config.GEOCAT_PASSWORD
+            config.PASSWORDS['PROD']
         )
         
         # Create authenticated session for DEV
@@ -175,7 +175,7 @@ def main():
         dev_session = create_authenticated_session(
             DEV_API_URL,
             config.GEOCAT_USERNAME,
-            config.GEOCAT_PASSWORD
+            config.PASSWORDS['DEV']
         )
         
         # Get groups from production

@@ -24,7 +24,7 @@ API_URL = API_URLS.get(ENVIRONMENT)
 # Passwords dictionary for multi-environment support
 PASSWORDS = {
     'PROD': GEOCAT_PASSWORD_PROD,
-    'INT': GEOCAT_PASSWORD_DEV,  # Assuming INT uses same as DEV
+    'INT': GEOCAT_PASSWORD_DEV,
     'DEV': GEOCAT_PASSWORD_DEV
 }
 
@@ -43,3 +43,5 @@ PARAMETER_PUBLICATION = True
 PATH_TO_MD_FILES = r'\\v0t0020a.adr.admin.ch\prod\kogis\igks\geocat\Metadatenapplikation geocat.ch entwickeln und betreiben (463)\Software geocat.ch entwickeln\Betrieb Applikation geocat.ch\XML Backup\20251203_prod\GeocatBackup_20251203-132543\metadata'
 UPDATE_DATE_STAMP = True
 ASSIGN_TO_CATALOG = True
+
+TRANSFER_OWNERSHIP = True

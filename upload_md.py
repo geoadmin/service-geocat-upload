@@ -65,7 +65,7 @@ def upload_md(
             "X-XSRF-TOKEN": xsrf_token,
             "accept": "application/json"
         })
-        logging.info("Authenticated successfully.")
+        logging.info("Authenticated successfully on DEV.")
         sys.stdout.flush()
     except Exception as e:
         logging.error(f"Authentication failed: {e}")
@@ -193,7 +193,7 @@ def upload_md(
                     # Import succeeded but no UUID in response - use report UUID as fallback
                     report_uuid = upload_response.get("uuid")
                     logging.info(f"✅ MEF imported successfully (report ID: {report_uuid})")
-                    logging.warning(f"⚠️  No metadata UUID found in response, skipping validation/publication")
+                    logging.warning(f"⚠️  No metadata UUID found in response, skipping validation/publication/ownership")
                     success_count += 1
                     sys.stdout.flush()
                     continue

@@ -1,0 +1,1717 @@
+[
+  {
+    "fieldName": "accessAndUseConstraints",
+    "value": "Rechtliche Einschränkungen",
+    "id": 249,
+    "langId": "roh",
+    "$$hashKey": "object:2423"
+  },
+  {
+    "fieldName": "accessAndUseConstraints",
+    "value": "Legal constraints",
+    "id": 245,
+    "langId": "eng",
+    "$$hashKey": "object:2424"
+  },
+  {
+    "fieldName": "accessAndUseConstraints",
+    "value": "Contraintes légales",
+    "id": 246,
+    "langId": "fre",
+    "$$hashKey": "object:2425"
+  },
+  {
+    "fieldName": "accessAndUseConstraints",
+    "value": "Rechtliche Einschränkungen",
+    "id": 247,
+    "langId": "ger",
+    "$$hashKey": "object:2426"
+  },
+  {
+    "fieldName": "accessAndUseConstraints",
+    "value": "Vincoli legali",
+    "id": 248,
+    "langId": "ita",
+    "$$hashKey": "object:2427"
+  },
+  {
+    "fieldName": "author",
+    "value": "Author",
+    "id": 344,
+    "langId": "eng",
+    "$$hashKey": "object:2428"
+  },
+  {
+    "fieldName": "author",
+    "value": "Autor",
+    "id": 348,
+    "langId": "roh",
+    "$$hashKey": "object:2429"
+  },
+  {
+    "fieldName": "author",
+    "value": "Autore",
+    "id": 347,
+    "langId": "ita",
+    "$$hashKey": "object:2430"
+  },
+  {
+    "fieldName": "author",
+    "value": "Autor",
+    "id": 346,
+    "langId": "ger",
+    "$$hashKey": "object:2431"
+  },
+  {
+    "fieldName": "author",
+    "value": "Auteur",
+    "id": 345,
+    "langId": "fre",
+    "$$hashKey": "object:2432"
+  },
+  {
+    "fieldName": "coAuthor",
+    "value": "Co-Autor",
+    "id": 356,
+    "langId": "ger",
+    "$$hashKey": "object:2433"
+  },
+  {
+    "fieldName": "coAuthor",
+    "value": "Co-author",
+    "id": 354,
+    "langId": "eng",
+    "$$hashKey": "object:2434"
+  },
+  {
+    "fieldName": "coAuthor",
+    "value": "Co-auteur",
+    "id": 355,
+    "langId": "fre",
+    "$$hashKey": "object:2435"
+  },
+  {
+    "fieldName": "coAuthor",
+    "value": "Co-Autor",
+    "id": 358,
+    "langId": "roh",
+    "$$hashKey": "object:2436"
+  },
+  {
+    "fieldName": "coAuthor",
+    "value": "Coautore",
+    "id": 357,
+    "langId": "ita",
+    "$$hashKey": "object:2437"
+  },
+  {
+    "fieldName": "collaborator",
+    "value": "Collaboratore",
+    "id": 362,
+    "langId": "ita",
+    "$$hashKey": "object:2438"
+  },
+  {
+    "fieldName": "collaborator",
+    "value": "Collaborator",
+    "id": 359,
+    "langId": "eng",
+    "$$hashKey": "object:2439"
+  },
+  {
+    "fieldName": "collaborator",
+    "value": "Collaborateur",
+    "id": 360,
+    "langId": "fre",
+    "$$hashKey": "object:2440"
+  },
+  {
+    "fieldName": "collaborator",
+    "value": "Mitarbeiter",
+    "id": 361,
+    "langId": "ger",
+    "$$hashKey": "object:2441"
+  },
+  {
+    "fieldName": "collaborator",
+    "value": "Mitarbeiter",
+    "id": 363,
+    "langId": "roh",
+    "$$hashKey": "object:2442"
+  },
+  {
+    "fieldName": "contributor",
+    "value": "Contributeur",
+    "id": 380,
+    "langId": "fre",
+    "$$hashKey": "object:2443"
+  },
+  {
+    "fieldName": "contributor",
+    "value": "Mitwirkender",
+    "id": 383,
+    "langId": "roh",
+    "$$hashKey": "object:2444"
+  },
+  {
+    "fieldName": "contributor",
+    "value": "Contributore",
+    "id": 382,
+    "langId": "ita",
+    "$$hashKey": "object:2445"
+  },
+  {
+    "fieldName": "contributor",
+    "value": "Mitwirkender",
+    "id": 381,
+    "langId": "ger",
+    "$$hashKey": "object:2446"
+  },
+  {
+    "fieldName": "contributor",
+    "value": "Contributor",
+    "id": 379,
+    "langId": "eng",
+    "$$hashKey": "object:2447"
+  },
+  {
+    "fieldName": "cookieWarning",
+    "value": "In order to be able to adjust our web offer optimally to your needs, we use the analysis tool Google Analytics. With it, your activities on the website are recorded in an anonymous form. Therefore, no personal data are transmitted or stored. If you continue using geocat.ch, we will assume you accept this. You will find further information on our page <a href=\"https://www.geocat.admin.ch/en/home/meta/terms-and-conditions.html\" target=\"_blank\">Legal framework</a>.",
+    "id": 230,
+    "langId": "eng",
+    "$$hashKey": "object:2448"
+  },
+  {
+    "fieldName": "cookieWarning",
+    "value": "Damit wir unser Webangebot optimal auf Ihre Bedürfnisse ausrichten können, verwenden wir das Analysetool Google Analytics. Dabei wird Ihr Verhalten auf der Website in anonymisierter Form erfasst. Es werden also keine personenbezogenen Daten übermittelt oder gespeichert. Wenn Sie weiter auf geocat.ch navigieren, nehmen wir an, dass Sie damit einverstanden sind. Weitere Informationen dazu finden Sie auf unserer <a href=\"https://www.geocat.admin.ch/de/home/meta/terms-and-conditions.html\" target=\"_blank\">Seite Rechtliches</a>.",
+    "id": 232,
+    "langId": "ger",
+    "$$hashKey": "object:2449"
+  },
+  {
+    "fieldName": "cookieWarning",
+    "value": "Per poter adattare la nostra offerta web in modo ottimale alle vostre esigenze, utilizziamo lo strumento di analisi Google Analytics. Ciò significa, che il vostro comportamento sul sito web viene registrato in forma anonima. Di conseguenza, non vengono trasmessi o memorizzati dati personali. Se continuate a utilizzare geocat.ch, riteniamo che accettiate queste condizioni. Troverete maggiori informazioni sulla nostra pagina <a href=\"https://www.geocat.admin.ch/it/home/meta/terms-and-conditions.html\" target=\"_blank\">Basi legali</a>.",
+    "id": 233,
+    "langId": "ita",
+    "$$hashKey": "object:2450"
+  },
+  {
+    "fieldName": "cookieWarning",
+    "value": "Afin de pouvoir adapter notre offre web de manière optimale à vos besoins, nous utilisons l’outil d’analyse Google Analytics. Ainsi, votre comportement sur le site web est enregistré anonymement. Par conséquent, aucune donnée personnelle n’est transmise ou stockée. Si vous continuez à utiliser geocat.ch, nous partons du principe que vous acceptez ces conditions. Vous trouverez de plus amples informations sur notre page <a href=\"https://www.geocat.admin.ch/fr/home/meta/terms-and-conditions.html\" target=\"_blank\">Informations juridiques</a>.",
+    "id": 231,
+    "langId": "fre",
+    "$$hashKey": "object:2451"
+  },
+  {
+    "fieldName": "cookieWarning",
+    "value": "Damit wir unser Webangebot optimal auf Ihre Bedürfnisse ausrichten können, verwenden wir das Analysetool Google Analytics. Dabei wird Ihr Verhalten auf der Website in anonymisierter Form erfasst. Es werden also keine personenbezogenen Daten übermittelt oder gespeichert. Wenn Sie weiter auf geocat.ch navigieren, nehmen wir an, dass Sie damit einverstanden sind. Weitere Informationen dazu finden Sie auf unserer <a href=\"https://www.geocat.admin.ch/de/home/meta/terms-and-conditions.html\" target=\"_blank\">Seite Rechtliches</a>.",
+    "id": 234,
+    "langId": "roh",
+    "$$hashKey": "object:2452"
+  },
+  {
+    "fieldName": "creation",
+    "value": "Création",
+    "id": 161,
+    "langId": "fre",
+    "$$hashKey": "object:2453"
+  },
+  {
+    "fieldName": "creation",
+    "value": "Creation",
+    "id": 160,
+    "langId": "eng",
+    "$$hashKey": "object:2454"
+  },
+  {
+    "fieldName": "creation",
+    "value": "Erstellung",
+    "id": 162,
+    "langId": "ger",
+    "$$hashKey": "object:2455"
+  },
+  {
+    "fieldName": "creation",
+    "value": "Creazione",
+    "id": 163,
+    "langId": "ita",
+    "$$hashKey": "object:2456"
+  },
+  {
+    "fieldName": "creation",
+    "value": "Erstellung",
+    "id": 164,
+    "langId": "roh",
+    "$$hashKey": "object:2457"
+  },
+  {
+    "fieldName": "custodian",
+    "value": "Custode",
+    "id": 307,
+    "langId": "ita",
+    "$$hashKey": "object:2458"
+  },
+  {
+    "fieldName": "custodian",
+    "value": "Custodian",
+    "id": 304,
+    "langId": "eng",
+    "$$hashKey": "object:2459"
+  },
+  {
+    "fieldName": "custodian",
+    "value": "Verwalter",
+    "id": 308,
+    "langId": "roh",
+    "$$hashKey": "object:2460"
+  },
+  {
+    "fieldName": "custodian",
+    "value": "Dépositaire",
+    "id": 305,
+    "langId": "fre",
+    "$$hashKey": "object:2461"
+  },
+  {
+    "fieldName": "custodian",
+    "value": "Verwalter",
+    "id": 306,
+    "langId": "ger",
+    "$$hashKey": "object:2462"
+  },
+  {
+    "fieldName": "dataset",
+    "value": "Datensatz",
+    "id": 189,
+    "langId": "roh",
+    "$$hashKey": "object:2463"
+  },
+  {
+    "fieldName": "dataset",
+    "value": "Jeu de données",
+    "id": 186,
+    "langId": "fre",
+    "$$hashKey": "object:2464"
+  },
+  {
+    "fieldName": "dataset",
+    "value": "Dataset",
+    "id": 185,
+    "langId": "eng",
+    "$$hashKey": "object:2465"
+  },
+  {
+    "fieldName": "dataset",
+    "value": "Datensatz",
+    "id": 187,
+    "langId": "ger",
+    "$$hashKey": "object:2466"
+  },
+  {
+    "fieldName": "dataset",
+    "value": "Insieme di dati",
+    "id": 188,
+    "langId": "ita",
+    "$$hashKey": "object:2467"
+  },
+  {
+    "fieldName": "distributor",
+    "value": "Verteiler",
+    "id": 323,
+    "langId": "roh",
+    "$$hashKey": "object:2468"
+  },
+  {
+    "fieldName": "distributor",
+    "value": "Distributore",
+    "id": 322,
+    "langId": "ita",
+    "$$hashKey": "object:2469"
+  },
+  {
+    "fieldName": "distributor",
+    "value": "Distributeur",
+    "id": 320,
+    "langId": "fre",
+    "$$hashKey": "object:2470"
+  },
+  {
+    "fieldName": "distributor",
+    "value": "Distributor",
+    "id": 319,
+    "langId": "eng",
+    "$$hashKey": "object:2471"
+  },
+  {
+    "fieldName": "distributor",
+    "value": "Verteiler",
+    "id": 321,
+    "langId": "ger",
+    "$$hashKey": "object:2472"
+  },
+  {
+    "fieldName": "downloadRecord",
+    "value": "Télécharger la métadonnée",
+    "id": 117,
+    "langId": "fre",
+    "$$hashKey": "object:2473"
+  },
+  {
+    "fieldName": "downloadRecord",
+    "value": "Scarica i metadati",
+    "id": 116,
+    "langId": "ita",
+    "$$hashKey": "object:2474"
+  },
+  {
+    "fieldName": "downloadRecord",
+    "value": "Metadaten herunterladen",
+    "id": 115,
+    "langId": "ger",
+    "$$hashKey": "object:2475"
+  },
+  {
+    "fieldName": "downloadRecord",
+    "value": "Metadaten herunterladen",
+    "id": 118,
+    "langId": "roh",
+    "$$hashKey": "object:2476"
+  },
+  {
+    "fieldName": "downloadRecord",
+    "value": "Download metadata",
+    "id": 119,
+    "langId": "eng",
+    "$$hashKey": "object:2477"
+  },
+  {
+    "fieldName": "download-resource",
+    "value": "Herunterladen",
+    "id": 148,
+    "langId": "roh",
+    "$$hashKey": "object:2478"
+  },
+  {
+    "fieldName": "download-resource",
+    "value": "Télécharger",
+    "id": 147,
+    "langId": "fre",
+    "$$hashKey": "object:2479"
+  },
+  {
+    "fieldName": "download-resource",
+    "value": "Herunterladen",
+    "id": 145,
+    "langId": "ger",
+    "$$hashKey": "object:2480"
+  },
+  {
+    "fieldName": "download-resource",
+    "value": "Scaricare",
+    "id": 146,
+    "langId": "ita",
+    "$$hashKey": "object:2481"
+  },
+  {
+    "fieldName": "download-resource",
+    "value": "Download",
+    "id": 149,
+    "langId": "eng",
+    "$$hashKey": "object:2482"
+  },
+  {
+    "fieldName": "editor",
+    "value": "Éditeur",
+    "id": 365,
+    "langId": "fre",
+    "$$hashKey": "object:2483"
+  },
+  {
+    "fieldName": "editor",
+    "value": "Editore",
+    "id": 367,
+    "langId": "ita",
+    "$$hashKey": "object:2484"
+  },
+  {
+    "fieldName": "editor",
+    "value": "Editor",
+    "id": 366,
+    "langId": "ger",
+    "$$hashKey": "object:2485"
+  },
+  {
+    "fieldName": "editor",
+    "value": "Editor",
+    "id": 368,
+    "langId": "roh",
+    "$$hashKey": "object:2486"
+  },
+  {
+    "fieldName": "editor",
+    "value": "Editor",
+    "id": 364,
+    "langId": "eng",
+    "$$hashKey": "object:2487"
+  },
+  {
+    "fieldName": "export-md-GM03",
+    "value": "Export Metadaten (XML GM03)",
+    "id": 213,
+    "langId": "roh",
+    "$$hashKey": "object:2488"
+  },
+  {
+    "fieldName": "export-md-GM03",
+    "value": "Export métadonnée (XML GM03)",
+    "id": 212,
+    "langId": "fre",
+    "$$hashKey": "object:2489"
+  },
+  {
+    "fieldName": "export-md-GM03",
+    "value": "Esportazione metadati (XML GM03)",
+    "id": 211,
+    "langId": "ita",
+    "$$hashKey": "object:2490"
+  },
+  {
+    "fieldName": "export-md-GM03",
+    "value": "Export Metadaten (XML GM03)",
+    "id": 210,
+    "langId": "ger",
+    "$$hashKey": "object:2491"
+  },
+  {
+    "fieldName": "export-md-GM03",
+    "value": "Export metadata (XML GM03)",
+    "id": 214,
+    "langId": "eng",
+    "$$hashKey": "object:2492"
+  },
+  {
+    "fieldName": "export-md-MEF",
+    "value": "Export métadonnée MEF (ZIP)",
+    "id": 227,
+    "langId": "fre",
+    "$$hashKey": "object:2493"
+  },
+  {
+    "fieldName": "export-md-MEF",
+    "value": "Export Metadaten MEF (ZIP)",
+    "id": 225,
+    "langId": "ger",
+    "$$hashKey": "object:2494"
+  },
+  {
+    "fieldName": "export-md-MEF",
+    "value": "Esportazione metadati MEF (ZIP)",
+    "id": 226,
+    "langId": "ita",
+    "$$hashKey": "object:2495"
+  },
+  {
+    "fieldName": "export-md-MEF",
+    "value": "Export metadata MEF (ZIP)",
+    "id": 229,
+    "langId": "eng",
+    "$$hashKey": "object:2496"
+  },
+  {
+    "fieldName": "export-md-MEF",
+    "value": "Export Metadaten MEF (ZIP)",
+    "id": 228,
+    "langId": "roh",
+    "$$hashKey": "object:2497"
+  },
+  {
+    "fieldName": "export-md-PDF",
+    "value": "Export Metadaten (PDF)",
+    "id": 218,
+    "langId": "roh",
+    "$$hashKey": "object:2498"
+  },
+  {
+    "fieldName": "export-md-PDF",
+    "value": "Export Metadaten (PDF)",
+    "id": 215,
+    "langId": "ger",
+    "$$hashKey": "object:2499"
+  },
+  {
+    "fieldName": "export-md-PDF",
+    "value": "Esportazione metadati (PDF)",
+    "id": 216,
+    "langId": "ita",
+    "$$hashKey": "object:2500"
+  },
+  {
+    "fieldName": "export-md-PDF",
+    "value": "Export métadonnée (PDF)",
+    "id": 217,
+    "langId": "fre",
+    "$$hashKey": "object:2501"
+  },
+  {
+    "fieldName": "export-md-PDF",
+    "value": "Export metadata (PDF)",
+    "id": 219,
+    "langId": "eng",
+    "$$hashKey": "object:2502"
+  },
+  {
+    "fieldName": "export-md-XMLDCATAP",
+    "value": "Export metadata (XML DCAT AP)",
+    "id": 284,
+    "langId": "eng",
+    "$$hashKey": "object:2503"
+  },
+  {
+    "fieldName": "export-md-XMLDCATAP",
+    "value": "Export metadata (XML DCAT AP)",
+    "id": 285,
+    "langId": "fre",
+    "$$hashKey": "object:2504"
+  },
+  {
+    "fieldName": "export-md-XMLDCATAP",
+    "value": "Export Metadaten (XML DCAT AP)",
+    "id": 286,
+    "langId": "ger",
+    "$$hashKey": "object:2505"
+  },
+  {
+    "fieldName": "export-md-XMLDCATAP",
+    "value": "Esportazione metadati (XML DCAT AP)",
+    "id": 287,
+    "langId": "ita",
+    "$$hashKey": "object:2506"
+  },
+  {
+    "fieldName": "export-md-XMLDCATAP",
+    "value": "Export Metadaten (XML DCAT AP)",
+    "id": 288,
+    "langId": "roh",
+    "$$hashKey": "object:2507"
+  },
+  {
+    "fieldName": "export-md-XMLeCH-0271",
+    "value": "Export Metadaten (XML eCH-0271)",
+    "id": 283,
+    "langId": "roh",
+    "$$hashKey": "object:2508"
+  },
+  {
+    "fieldName": "export-md-XMLeCH-0271",
+    "value": "Esportazione metadati (XML eCH-0271)",
+    "id": 282,
+    "langId": "ita",
+    "$$hashKey": "object:2509"
+  },
+  {
+    "fieldName": "export-md-XMLeCH-0271",
+    "value": "Export Metadaten (XML eCH-0271)",
+    "id": 281,
+    "langId": "ger",
+    "$$hashKey": "object:2510"
+  },
+  {
+    "fieldName": "export-md-XMLeCH-0271",
+    "value": "Export metadata (XML eCH-0271)",
+    "id": 279,
+    "langId": "eng",
+    "$$hashKey": "object:2511"
+  },
+  {
+    "fieldName": "export-md-XMLeCH-0271",
+    "value": "Export metadata (XML eCH-0271)",
+    "id": 280,
+    "langId": "fre",
+    "$$hashKey": "object:2512"
+  },
+  {
+    "fieldName": "export-md-XMLISO19139",
+    "value": "Export metadata (XML ISO19139)",
+    "id": 209,
+    "langId": "eng",
+    "$$hashKey": "object:2513"
+  },
+  {
+    "fieldName": "export-md-XMLISO19139",
+    "value": "Export métadonnée (XML ISO19139)",
+    "id": 207,
+    "langId": "fre",
+    "$$hashKey": "object:2514"
+  },
+  {
+    "fieldName": "export-md-XMLISO19139",
+    "value": "Esportazione metadati (XML ISO19139)",
+    "id": 206,
+    "langId": "ita",
+    "$$hashKey": "object:2515"
+  },
+  {
+    "fieldName": "export-md-XMLISO19139",
+    "value": "Export Metadaten (XML ISO19139)",
+    "id": 205,
+    "langId": "ger",
+    "$$hashKey": "object:2516"
+  },
+  {
+    "fieldName": "export-md-XMLISO19139",
+    "value": "Export Metadaten (XML ISO19139)",
+    "id": 208,
+    "langId": "roh",
+    "$$hashKey": "object:2517"
+  },
+  {
+    "fieldName": "facet-cl_topic",
+    "value": "Thème",
+    "id": 181,
+    "langId": "fre",
+    "$$hashKey": "object:2518"
+  },
+  {
+    "fieldName": "facet-cl_topic",
+    "value": "Topic",
+    "id": 180,
+    "langId": "eng",
+    "$$hashKey": "object:2519"
+  },
+  {
+    "fieldName": "facet-cl_topic",
+    "value": "Thema",
+    "id": 182,
+    "langId": "ger",
+    "$$hashKey": "object:2520"
+  },
+  {
+    "fieldName": "facet-cl_topic",
+    "value": "Tema",
+    "id": 183,
+    "langId": "ita",
+    "$$hashKey": "object:2521"
+  },
+  {
+    "fieldName": "facet-cl_topic",
+    "value": "Tema",
+    "id": 184,
+    "langId": "roh",
+    "$$hashKey": "object:2522"
+  },
+  {
+    "fieldName": "facet-groupOwner",
+    "value": "Katalog",
+    "id": 100,
+    "langId": "ger",
+    "$$hashKey": "object:2523"
+  },
+  {
+    "fieldName": "facet-groupOwner",
+    "value": "Catalogo",
+    "id": 101,
+    "langId": "ita",
+    "$$hashKey": "object:2524"
+  },
+  {
+    "fieldName": "facet-groupOwner",
+    "value": "Catalogue",
+    "id": 102,
+    "langId": "fre",
+    "$$hashKey": "object:2525"
+  },
+  {
+    "fieldName": "facet-groupOwner",
+    "value": "Katalog",
+    "id": 103,
+    "langId": "roh",
+    "$$hashKey": "object:2526"
+  },
+  {
+    "fieldName": "facet-groupOwner",
+    "value": "Catalogue",
+    "id": 104,
+    "langId": "eng",
+    "$$hashKey": "object:2527"
+  },
+  {
+    "fieldName": "facet-resolutionDistance",
+    "value": "Risoluzione",
+    "id": 111,
+    "langId": "ita",
+    "$$hashKey": "object:2528"
+  },
+  {
+    "fieldName": "facet-resolutionDistance",
+    "value": "Auflösung",
+    "id": 110,
+    "langId": "ger",
+    "$$hashKey": "object:2529"
+  },
+  {
+    "fieldName": "facet-resolutionDistance",
+    "value": "Résolution",
+    "id": 112,
+    "langId": "fre",
+    "$$hashKey": "object:2530"
+  },
+  {
+    "fieldName": "facet-resolutionDistance",
+    "value": "Auflösung",
+    "id": 113,
+    "langId": "roh",
+    "$$hashKey": "object:2531"
+  },
+  {
+    "fieldName": "facet-resolutionDistance",
+    "value": "Resolution",
+    "id": 114,
+    "langId": "eng",
+    "$$hashKey": "object:2532"
+  },
+  {
+    "fieldName": "focusOn",
+    "value": "Suchen mit",
+    "id": 202,
+    "langId": "ger",
+    "$$hashKey": "object:2533"
+  },
+  {
+    "fieldName": "focusOn",
+    "value": "Ricerca con",
+    "id": 203,
+    "langId": "ita",
+    "$$hashKey": "object:2534"
+  },
+  {
+    "fieldName": "focusOn",
+    "value": "Suchen mit",
+    "id": 204,
+    "langId": "roh",
+    "$$hashKey": "object:2535"
+  },
+  {
+    "fieldName": "focusOn",
+    "value": "Rechercher avec",
+    "id": 201,
+    "langId": "fre",
+    "$$hashKey": "object:2536"
+  },
+  {
+    "fieldName": "focusOn",
+    "value": "Search with",
+    "id": 200,
+    "langId": "eng",
+    "$$hashKey": "object:2537"
+  },
+  {
+    "fieldName": "funder",
+    "value": "Investisseur",
+    "id": 385,
+    "langId": "fre",
+    "$$hashKey": "object:2538"
+  },
+  {
+    "fieldName": "funder",
+    "value": "Funder",
+    "id": 384,
+    "langId": "eng",
+    "$$hashKey": "object:2539"
+  },
+  {
+    "fieldName": "funder",
+    "value": "Investor",
+    "id": 388,
+    "langId": "roh",
+    "$$hashKey": "object:2540"
+  },
+  {
+    "fieldName": "funder",
+    "value": "Finanziatore",
+    "id": 387,
+    "langId": "ita",
+    "$$hashKey": "object:2541"
+  },
+  {
+    "fieldName": "funder",
+    "value": "Investor",
+    "id": 386,
+    "langId": "ger",
+    "$$hashKey": "object:2542"
+  },
+  {
+    "fieldName": "gmd:representationType",
+    "value": "Tipo di rappresentazione",
+    "id": 141,
+    "langId": "ita",
+    "$$hashKey": "object:2543"
+  },
+  {
+    "fieldName": "gmd:representationType",
+    "value": "Darstellungsart",
+    "id": 143,
+    "langId": "roh",
+    "$$hashKey": "object:2544"
+  },
+  {
+    "fieldName": "gmd:representationType",
+    "value": "Type de représentation",
+    "id": 142,
+    "langId": "fre",
+    "$$hashKey": "object:2545"
+  },
+  {
+    "fieldName": "gmd:representationType",
+    "value": "Representation type",
+    "id": 144,
+    "langId": "eng",
+    "$$hashKey": "object:2546"
+  },
+  {
+    "fieldName": "gmd:representationType",
+    "value": "Darstellungsart",
+    "id": 140,
+    "langId": "ger",
+    "$$hashKey": "object:2547"
+  },
+  {
+    "fieldName": "lastRecords",
+    "value": "Zuletzt geändert",
+    "id": 120,
+    "langId": "ger",
+    "$$hashKey": "object:2548"
+  },
+  {
+    "fieldName": "lastRecords",
+    "value": "Last modified",
+    "id": 124,
+    "langId": "eng",
+    "$$hashKey": "object:2549"
+  },
+  {
+    "fieldName": "lastRecords",
+    "value": "Ultima modifica",
+    "id": 121,
+    "langId": "ita",
+    "$$hashKey": "object:2550"
+  },
+  {
+    "fieldName": "lastRecords",
+    "value": "Dernière modification",
+    "id": 122,
+    "langId": "fre",
+    "$$hashKey": "object:2551"
+  },
+  {
+    "fieldName": "lastRecords",
+    "value": "Zuletzt geändert",
+    "id": 123,
+    "langId": "roh",
+    "$$hashKey": "object:2552"
+  },
+  {
+    "fieldName": "map",
+    "value": "Karte",
+    "id": 128,
+    "langId": "roh",
+    "$$hashKey": "object:2553"
+  },
+  {
+    "fieldName": "map",
+    "value": "Karte",
+    "id": 125,
+    "langId": "ger",
+    "$$hashKey": "object:2554"
+  },
+  {
+    "fieldName": "map",
+    "value": "Carta",
+    "id": 126,
+    "langId": "ita",
+    "$$hashKey": "object:2555"
+  },
+  {
+    "fieldName": "map",
+    "value": "Carte",
+    "id": 127,
+    "langId": "fre",
+    "$$hashKey": "object:2556"
+  },
+  {
+    "fieldName": "map",
+    "value": "Map",
+    "id": 129,
+    "langId": "eng",
+    "$$hashKey": "object:2557"
+  },
+  {
+    "fieldName": "mediator",
+    "value": "Médiateur",
+    "id": 370,
+    "langId": "fre",
+    "$$hashKey": "object:2558"
+  },
+  {
+    "fieldName": "mediator",
+    "value": "Mediator",
+    "id": 371,
+    "langId": "ger",
+    "$$hashKey": "object:2559"
+  },
+  {
+    "fieldName": "mediator",
+    "value": "Mediatore",
+    "id": 372,
+    "langId": "ita",
+    "$$hashKey": "object:2560"
+  },
+  {
+    "fieldName": "mediator",
+    "value": "Mediator",
+    "id": 373,
+    "langId": "roh",
+    "$$hashKey": "object:2561"
+  },
+  {
+    "fieldName": "mediator",
+    "value": "Mediator",
+    "id": 369,
+    "langId": "eng",
+    "$$hashKey": "object:2562"
+  },
+  {
+    "fieldName": "model",
+    "value": "Data model",
+    "id": 190,
+    "langId": "eng",
+    "$$hashKey": "object:2563"
+  },
+  {
+    "fieldName": "model",
+    "value": "Modèle de données",
+    "id": 191,
+    "langId": "fre",
+    "$$hashKey": "object:2564"
+  },
+  {
+    "fieldName": "model",
+    "value": "Datenmodell",
+    "id": 192,
+    "langId": "ger",
+    "$$hashKey": "object:2565"
+  },
+  {
+    "fieldName": "model",
+    "value": "Modello di dati",
+    "id": 193,
+    "langId": "ita",
+    "$$hashKey": "object:2566"
+  },
+  {
+    "fieldName": "model",
+    "value": "Datenmodell",
+    "id": 194,
+    "langId": "roh",
+    "$$hashKey": "object:2567"
+  },
+  {
+    "fieldName": "moreLikeType",
+    "value": "Similaire",
+    "id": 275,
+    "langId": "fre",
+    "$$hashKey": "object:2568"
+  },
+  {
+    "fieldName": "moreLikeType",
+    "value": "Similar",
+    "id": 274,
+    "langId": "eng",
+    "$$hashKey": "object:2569"
+  },
+  {
+    "fieldName": "moreLikeType",
+    "value": "Ähnlicher",
+    "id": 278,
+    "langId": "roh",
+    "$$hashKey": "object:2570"
+  },
+  {
+    "fieldName": "moreLikeType",
+    "value": "Similar",
+    "id": 277,
+    "langId": "ita",
+    "$$hashKey": "object:2571"
+  },
+  {
+    "fieldName": "moreLikeType",
+    "value": "Ähnlicher",
+    "id": 276,
+    "langId": "ger",
+    "$$hashKey": "object:2572"
+  },
+  {
+    "fieldName": "noLayersFound",
+    "value": "Aucune couche",
+    "id": 251,
+    "langId": "fre",
+    "$$hashKey": "object:2573"
+  },
+  {
+    "fieldName": "noLayersFound",
+    "value": "No layers found",
+    "id": 250,
+    "langId": "eng",
+    "$$hashKey": "object:2574"
+  },
+  {
+    "fieldName": "noLayersFound",
+    "value": "Keine Layer gefunden",
+    "id": 254,
+    "langId": "roh",
+    "$$hashKey": "object:2575"
+  },
+  {
+    "fieldName": "noLayersFound",
+    "value": "Nessun strato trovato",
+    "id": 253,
+    "langId": "ita",
+    "$$hashKey": "object:2576"
+  },
+  {
+    "fieldName": "noLayersFound",
+    "value": "Keine Layer gefunden",
+    "id": 252,
+    "langId": "ger",
+    "$$hashKey": "object:2577"
+  },
+  {
+    "fieldName": "originator",
+    "value": "Urheber",
+    "id": 328,
+    "langId": "roh",
+    "$$hashKey": "object:2578"
+  },
+  {
+    "fieldName": "originator",
+    "value": "Originatore",
+    "id": 327,
+    "langId": "ita",
+    "$$hashKey": "object:2579"
+  },
+  {
+    "fieldName": "originator",
+    "value": "Originator",
+    "id": 324,
+    "langId": "eng",
+    "$$hashKey": "object:2580"
+  },
+  {
+    "fieldName": "originator",
+    "value": "Urheber",
+    "id": 326,
+    "langId": "ger",
+    "$$hashKey": "object:2581"
+  },
+  {
+    "fieldName": "originator",
+    "value": "Organisateur",
+    "id": 325,
+    "langId": "fre",
+    "$$hashKey": "object:2582"
+  },
+  {
+    "fieldName": "owner",
+    "value": "Owner",
+    "id": 309,
+    "langId": "eng",
+    "$$hashKey": "object:2583"
+  },
+  {
+    "fieldName": "owner",
+    "value": "Eigentümer",
+    "id": 311,
+    "langId": "ger",
+    "$$hashKey": "object:2584"
+  },
+  {
+    "fieldName": "owner",
+    "value": "Eigentümer",
+    "id": 313,
+    "langId": "roh",
+    "$$hashKey": "object:2585"
+  },
+  {
+    "fieldName": "owner",
+    "value": "Proprietario",
+    "id": 312,
+    "langId": "ita",
+    "$$hashKey": "object:2586"
+  },
+  {
+    "fieldName": "owner",
+    "value": "Propriétaire",
+    "id": 310,
+    "langId": "fre",
+    "$$hashKey": "object:2587"
+  },
+  {
+    "fieldName": "planningCadastre",
+    "value": "E Raumplanung, Grundstückskataster",
+    "id": 239,
+    "langId": "roh",
+    "$$hashKey": "object:2588"
+  },
+  {
+    "fieldName": "planningCadastre",
+    "value": "E Raumplanung, Grundstückskataster",
+    "id": 237,
+    "langId": "ger",
+    "$$hashKey": "object:2589"
+  },
+  {
+    "fieldName": "planningCadastre",
+    "value": "E Développement territorial, cadastre foncier",
+    "id": 236,
+    "langId": "fre",
+    "$$hashKey": "object:2590"
+  },
+  {
+    "fieldName": "planningCadastre",
+    "value": "E Spatial Planning, Cadastre",
+    "id": 235,
+    "langId": "eng",
+    "$$hashKey": "object:2591"
+  },
+  {
+    "fieldName": "planningCadastre",
+    "value": "E Pianificazione territoriale, catasto fondiario",
+    "id": 238,
+    "langId": "ita",
+    "$$hashKey": "object:2592"
+  },
+  {
+    "fieldName": "planningCadastre_Planning",
+    "value": "E1 Raumplanung, Raumentwicklung",
+    "id": 242,
+    "langId": "ger",
+    "$$hashKey": "object:2593"
+  },
+  {
+    "fieldName": "planningCadastre_Planning",
+    "value": "E1 Spatial Planning, Spatial Development",
+    "id": 240,
+    "langId": "eng",
+    "$$hashKey": "object:2594"
+  },
+  {
+    "fieldName": "planningCadastre_Planning",
+    "value": "E1 Développement territorial",
+    "id": 241,
+    "langId": "fre",
+    "$$hashKey": "object:2595"
+  },
+  {
+    "fieldName": "planningCadastre_Planning",
+    "value": "E1 Pianificazione e sviluppo territoriale",
+    "id": 243,
+    "langId": "ita",
+    "$$hashKey": "object:2596"
+  },
+  {
+    "fieldName": "planningCadastre_Planning",
+    "value": "E1 Raumplanung, Raumentwicklung",
+    "id": 244,
+    "langId": "roh",
+    "$$hashKey": "object:2597"
+  },
+  {
+    "fieldName": "pointOfContact",
+    "value": "Point de contact",
+    "id": 295,
+    "langId": "fre",
+    "$$hashKey": "object:2598"
+  },
+  {
+    "fieldName": "pointOfContact",
+    "value": "Ansprechpartner",
+    "id": 298,
+    "langId": "roh",
+    "$$hashKey": "object:2599"
+  },
+  {
+    "fieldName": "pointOfContact",
+    "value": "Punto di contatto",
+    "id": 297,
+    "langId": "ita",
+    "$$hashKey": "object:2600"
+  },
+  {
+    "fieldName": "pointOfContact",
+    "value": "Ansprechpartner",
+    "id": 296,
+    "langId": "ger",
+    "$$hashKey": "object:2601"
+  },
+  {
+    "fieldName": "pointOfContact",
+    "value": "Point of contact",
+    "id": 294,
+    "langId": "eng",
+    "$$hashKey": "object:2602"
+  },
+  {
+    "fieldName": "principalInvestigator",
+    "value": "Projektleiter",
+    "id": 333,
+    "langId": "roh",
+    "$$hashKey": "object:2603"
+  },
+  {
+    "fieldName": "principalInvestigator",
+    "value": "Principal investigator",
+    "id": 329,
+    "langId": "eng",
+    "$$hashKey": "object:2604"
+  },
+  {
+    "fieldName": "principalInvestigator",
+    "value": "Auteur principal de la recherche",
+    "id": 330,
+    "langId": "fre",
+    "$$hashKey": "object:2605"
+  },
+  {
+    "fieldName": "principalInvestigator",
+    "value": "Projektleiter",
+    "id": 331,
+    "langId": "ger",
+    "$$hashKey": "object:2606"
+  },
+  {
+    "fieldName": "principalInvestigator",
+    "value": "Ricercatore principale",
+    "id": 332,
+    "langId": "ita",
+    "$$hashKey": "object:2607"
+  },
+  {
+    "fieldName": "processor",
+    "value": "Processor",
+    "id": 334,
+    "langId": "eng",
+    "$$hashKey": "object:2608"
+  },
+  {
+    "fieldName": "processor",
+    "value": "Processore",
+    "id": 337,
+    "langId": "ita",
+    "$$hashKey": "object:2609"
+  },
+  {
+    "fieldName": "processor",
+    "value": "Bearbeiter",
+    "id": 336,
+    "langId": "ger",
+    "$$hashKey": "object:2610"
+  },
+  {
+    "fieldName": "processor",
+    "value": "Auteur du traitement",
+    "id": 335,
+    "langId": "fre",
+    "$$hashKey": "object:2611"
+  },
+  {
+    "fieldName": "processor",
+    "value": "Bearbeiter",
+    "id": 338,
+    "langId": "roh",
+    "$$hashKey": "object:2612"
+  },
+  {
+    "fieldName": "publication",
+    "value": "Publication",
+    "id": 165,
+    "langId": "eng",
+    "$$hashKey": "object:2613"
+  },
+  {
+    "fieldName": "publication",
+    "value": "Publication",
+    "id": 166,
+    "langId": "fre",
+    "$$hashKey": "object:2614"
+  },
+  {
+    "fieldName": "publication",
+    "value": "Publikation",
+    "id": 167,
+    "langId": "ger",
+    "$$hashKey": "object:2615"
+  },
+  {
+    "fieldName": "publication",
+    "value": "Pubblicazione",
+    "id": 168,
+    "langId": "ita",
+    "$$hashKey": "object:2616"
+  },
+  {
+    "fieldName": "publication",
+    "value": "Publikation",
+    "id": 169,
+    "langId": "roh",
+    "$$hashKey": "object:2617"
+  },
+  {
+    "fieldName": "publisher",
+    "value": "Responsable de la publication",
+    "id": 340,
+    "langId": "fre",
+    "$$hashKey": "object:2618"
+  },
+  {
+    "fieldName": "publisher",
+    "value": "Herausgeber",
+    "id": 341,
+    "langId": "ger",
+    "$$hashKey": "object:2619"
+  },
+  {
+    "fieldName": "publisher",
+    "value": "Editore",
+    "id": 342,
+    "langId": "ita",
+    "$$hashKey": "object:2620"
+  },
+  {
+    "fieldName": "publisher",
+    "value": "Herausgeber",
+    "id": 343,
+    "langId": "roh",
+    "$$hashKey": "object:2621"
+  },
+  {
+    "fieldName": "publisher",
+    "value": "Publisher",
+    "id": 339,
+    "langId": "eng",
+    "$$hashKey": "object:2622"
+  },
+  {
+    "fieldName": "resourceProvider",
+    "value": "Anbieter",
+    "id": 303,
+    "langId": "roh",
+    "$$hashKey": "object:2623"
+  },
+  {
+    "fieldName": "resourceProvider",
+    "value": "Fournisseur",
+    "id": 300,
+    "langId": "fre",
+    "$$hashKey": "object:2624"
+  },
+  {
+    "fieldName": "resourceProvider",
+    "value": "Resource provider",
+    "id": 299,
+    "langId": "eng",
+    "$$hashKey": "object:2625"
+  },
+  {
+    "fieldName": "resourceProvider",
+    "value": "Fornitore di risorse",
+    "id": 302,
+    "langId": "ita",
+    "$$hashKey": "object:2626"
+  },
+  {
+    "fieldName": "resourceProvider",
+    "value": "Anbieter",
+    "id": 301,
+    "langId": "ger",
+    "$$hashKey": "object:2627"
+  },
+  {
+    "fieldName": "revision",
+    "value": "Überarbeitung",
+    "id": 172,
+    "langId": "ger",
+    "$$hashKey": "object:2628"
+  },
+  {
+    "fieldName": "revision",
+    "value": "Révision",
+    "id": 171,
+    "langId": "fre",
+    "$$hashKey": "object:2629"
+  },
+  {
+    "fieldName": "revision",
+    "value": "Überarbeitung",
+    "id": 174,
+    "langId": "roh",
+    "$$hashKey": "object:2630"
+  },
+  {
+    "fieldName": "revision",
+    "value": "Revisione",
+    "id": 173,
+    "langId": "ita",
+    "$$hashKey": "object:2631"
+  },
+  {
+    "fieldName": "revision",
+    "value": "Revision",
+    "id": 170,
+    "langId": "eng",
+    "$$hashKey": "object:2632"
+  },
+  {
+    "fieldName": "rightsHolder",
+    "value": "Rechtsinhaber",
+    "id": 378,
+    "langId": "roh",
+    "$$hashKey": "object:2633"
+  },
+  {
+    "fieldName": "rightsHolder",
+    "value": "Rights holder",
+    "id": 374,
+    "langId": "eng",
+    "$$hashKey": "object:2634"
+  },
+  {
+    "fieldName": "rightsHolder",
+    "value": "Détenteur des droits",
+    "id": 375,
+    "langId": "fre",
+    "$$hashKey": "object:2635"
+  },
+  {
+    "fieldName": "rightsHolder",
+    "value": "Rechtsinhaber",
+    "id": 376,
+    "langId": "ger",
+    "$$hashKey": "object:2636"
+  },
+  {
+    "fieldName": "rightsHolder",
+    "value": "Titolare dei diritti",
+    "id": 377,
+    "langId": "ita",
+    "$$hashKey": "object:2637"
+  },
+  {
+    "fieldName": "service",
+    "value": "Service",
+    "id": 195,
+    "langId": "eng",
+    "$$hashKey": "object:2638"
+  },
+  {
+    "fieldName": "service",
+    "value": "Service",
+    "id": 196,
+    "langId": "fre",
+    "$$hashKey": "object:2639"
+  },
+  {
+    "fieldName": "service",
+    "value": "Dienst",
+    "id": 197,
+    "langId": "ger",
+    "$$hashKey": "object:2640"
+  },
+  {
+    "fieldName": "service",
+    "value": "Servizio",
+    "id": 198,
+    "langId": "ita",
+    "$$hashKey": "object:2641"
+  },
+  {
+    "fieldName": "service",
+    "value": "Dienst",
+    "id": 199,
+    "langId": "roh",
+    "$$hashKey": "object:2642"
+  },
+  {
+    "fieldName": "shareOn",
+    "value": "Teilen und kommentieren",
+    "id": 130,
+    "langId": "ger",
+    "$$hashKey": "object:2643"
+  },
+  {
+    "fieldName": "shareOn",
+    "value": "Share and comment",
+    "id": 134,
+    "langId": "eng",
+    "$$hashKey": "object:2644"
+  },
+  {
+    "fieldName": "shareOn",
+    "value": "Teilen und kommentieren",
+    "id": 133,
+    "langId": "roh",
+    "$$hashKey": "object:2645"
+  },
+  {
+    "fieldName": "shareOn",
+    "value": "Partager et commenter",
+    "id": 132,
+    "langId": "fre",
+    "$$hashKey": "object:2646"
+  },
+  {
+    "fieldName": "shareOn",
+    "value": "Condividere e commentare",
+    "id": 131,
+    "langId": "ita",
+    "$$hashKey": "object:2647"
+  },
+  {
+    "fieldName": "stakeholder",
+    "value": "Parte interessata",
+    "id": 392,
+    "langId": "ita",
+    "$$hashKey": "object:2648"
+  },
+  {
+    "fieldName": "stakeholder",
+    "value": "Stakeholder",
+    "id": 389,
+    "langId": "eng",
+    "$$hashKey": "object:2649"
+  },
+  {
+    "fieldName": "stakeholder",
+    "value": "Stakeholder",
+    "id": 391,
+    "langId": "ger",
+    "$$hashKey": "object:2650"
+  },
+  {
+    "fieldName": "stakeholder",
+    "value": "Partie prenante",
+    "id": 390,
+    "langId": "fre",
+    "$$hashKey": "object:2651"
+  },
+  {
+    "fieldName": "stakeholder",
+    "value": "Stakeholder",
+    "id": 393,
+    "langId": "roh",
+    "$$hashKey": "object:2652"
+  },
+  {
+    "fieldName": "testGeocatLink",
+    "value": "Passa a geocat.ch",
+    "id": 267,
+    "langId": "ita",
+    "$$hashKey": "object:2653"
+  },
+  {
+    "fieldName": "testGeocatLink",
+    "value": "Wechseln Sie zu geocat.ch",
+    "id": 266,
+    "langId": "ger",
+    "$$hashKey": "object:2654"
+  },
+  {
+    "fieldName": "testGeocatLink",
+    "value": "Basculer vers geocat.ch",
+    "id": 265,
+    "langId": "fre",
+    "$$hashKey": "object:2655"
+  },
+  {
+    "fieldName": "testGeocatLink",
+    "value": "Switch to geocat.ch",
+    "id": 264,
+    "langId": "eng",
+    "$$hashKey": "object:2656"
+  },
+  {
+    "fieldName": "testGeocatLink",
+    "value": "Probieren Sie das neue geocat.ch",
+    "id": 268,
+    "langId": "roh",
+    "$$hashKey": "object:2657"
+  },
+  {
+    "fieldName": "testGeocatLinkTooltip",
+    "value": "Testen Sie die neue Benutzeroberfläche von geocat.ch",
+    "id": 273,
+    "langId": "roh",
+    "$$hashKey": "object:2658"
+  },
+  {
+    "fieldName": "testGeocatLinkTooltip",
+    "value": "Prova la nuova interfaccia utente di geocat.ch",
+    "id": 272,
+    "langId": "ita",
+    "$$hashKey": "object:2659"
+  },
+  {
+    "fieldName": "testGeocatLinkTooltip",
+    "value": "Testen Sie die neue Benutzeroberfläche von geocat.ch",
+    "id": 271,
+    "langId": "ger",
+    "$$hashKey": "object:2660"
+  },
+  {
+    "fieldName": "testGeocatLinkTooltip",
+    "value": "Essayez la nouvelle interface utilisateur de geocat.ch",
+    "id": 270,
+    "langId": "fre",
+    "$$hashKey": "object:2661"
+  },
+  {
+    "fieldName": "testGeocatLinkTooltip",
+    "value": "Try out the new geocat.ch user interface",
+    "id": 269,
+    "langId": "eng",
+    "$$hashKey": "object:2662"
+  },
+  {
+    "fieldName": "user",
+    "value": "Nutzer",
+    "id": 318,
+    "langId": "roh",
+    "$$hashKey": "object:2663"
+  },
+  {
+    "fieldName": "user",
+    "value": "Nutzer",
+    "id": 316,
+    "langId": "ger",
+    "$$hashKey": "object:2664"
+  },
+  {
+    "fieldName": "user",
+    "value": "Utente",
+    "id": 317,
+    "langId": "ita",
+    "$$hashKey": "object:2665"
+  },
+  {
+    "fieldName": "user",
+    "value": "User",
+    "id": 314,
+    "langId": "eng",
+    "$$hashKey": "object:2666"
+  },
+  {
+    "fieldName": "user",
+    "value": "Utilisateur",
+    "id": 315,
+    "langId": "fre",
+    "$$hashKey": "object:2667"
+  }
+]

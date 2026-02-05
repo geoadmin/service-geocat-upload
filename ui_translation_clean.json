@@ -1,0 +1,1472 @@
+[
+  {
+    "fieldName": "accessAndUseConstraints",
+    "value": "Rechtliche Einschränkungen",
+    "id": 859,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "accessAndUseConstraints",
+    "value": "Legal constraints",
+    "id": 855,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "accessAndUseConstraints",
+    "value": "Contraintes légales",
+    "id": 856,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "accessAndUseConstraints",
+    "value": "Rechtliche Einschränkungen",
+    "id": 857,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "accessAndUseConstraints",
+    "value": "Vincoli legali",
+    "id": 858,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "author",
+    "value": "Author",
+    "id": 974,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "author",
+    "value": "Autor",
+    "id": 978,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "author",
+    "value": "Autore",
+    "id": 977,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "author",
+    "value": "Autor",
+    "id": 976,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "author",
+    "value": "Auteur",
+    "id": 975,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "coAuthor",
+    "value": "Co-Autor",
+    "id": 986,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "coAuthor",
+    "value": "Co-author",
+    "id": 984,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "coAuthor",
+    "value": "Co-auteur",
+    "id": 985,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "coAuthor",
+    "value": "Co-Autor",
+    "id": 988,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "coAuthor",
+    "value": "Coautore",
+    "id": 987,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "collaborator",
+    "value": "Collaboratore",
+    "id": 992,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "collaborator",
+    "value": "Collaborator",
+    "id": 989,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "collaborator",
+    "value": "Collaborateur",
+    "id": 990,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "collaborator",
+    "value": "Mitarbeiter",
+    "id": 991,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "collaborator",
+    "value": "Mitarbeiter",
+    "id": 993,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "contributor",
+    "value": "Contributeur",
+    "id": 1010,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "contributor",
+    "value": "Mitwirkender",
+    "id": 1013,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "contributor",
+    "value": "Contributore",
+    "id": 1012,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "contributor",
+    "value": "Mitwirkender",
+    "id": 1011,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "contributor",
+    "value": "Contributor",
+    "id": 1009,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "cookieWarning",
+    "value": "In order to be able to adjust our web offer optimally to your needs, we use the analysis tool Google Analytics. With it, your activities on the website are recorded in an anonymous form. Therefore, no personal data are transmitted or stored. If you continue using geocat.ch, we will assume you accept this. You will find further information on our page <a href=\"https://www.geocat.admin.ch/en/home/meta/terms-and-conditions.html\" target=\"_blank\">Legal framework</a>.",
+    "id": 840,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "cookieWarning",
+    "value": "Damit wir unser Webangebot optimal auf Ihre Bedürfnisse ausrichten können, verwenden wir das Analysetool Google Analytics. Dabei wird Ihr Verhalten auf der Website in anonymisierter Form erfasst. Es werden also keine personenbezogenen Daten übermittelt oder gespeichert. Wenn Sie weiter auf geocat.ch navigieren, nehmen wir an, dass Sie damit einverstanden sind. Weitere Informationen dazu finden Sie auf unserer <a href=\"https://www.geocat.admin.ch/de/home/meta/terms-and-conditions.html\" target=\"_blank\">Seite Rechtliches</a>.",
+    "id": 842,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "cookieWarning",
+    "value": "Per poter adattare la nostra offerta web in modo ottimale alle vostre esigenze, utilizziamo lo strumento di analisi Google Analytics. Ciò significa, che il vostro comportamento sul sito web viene registrato in forma anonima. Di conseguenza, non vengono trasmessi o memorizzati dati personali. Se continuate a utilizzare geocat.ch, riteniamo che accettiate queste condizioni. Troverete maggiori informazioni sulla nostra pagina <a href=\"https://www.geocat.admin.ch/it/home/meta/terms-and-conditions.html\" target=\"_blank\">Basi legali</a>.",
+    "id": 843,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "cookieWarning",
+    "value": "Afin de pouvoir adapter notre offre web de manière optimale à vos besoins, nous utilisons l’outil d’analyse Google Analytics. Ainsi, votre comportement sur le site web est enregistré anonymement. Par conséquent, aucune donnée personnelle n’est transmise ou stockée. Si vous continuez à utiliser geocat.ch, nous partons du principe que vous acceptez ces conditions. Vous trouverez de plus amples informations sur notre page <a href=\"https://www.geocat.admin.ch/fr/home/meta/terms-and-conditions.html\" target=\"_blank\">Informations juridiques</a>.",
+    "id": 841,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "cookieWarning",
+    "value": "Damit wir unser Webangebot optimal auf Ihre Bedürfnisse ausrichten können, verwenden wir das Analysetool Google Analytics. Dabei wird Ihr Verhalten auf der Website in anonymisierter Form erfasst. Es werden also keine personenbezogenen Daten übermittelt oder gespeichert. Wenn Sie weiter auf geocat.ch navigieren, nehmen wir an, dass Sie damit einverstanden sind. Weitere Informationen dazu finden Sie auf unserer <a href=\"https://www.geocat.admin.ch/de/home/meta/terms-and-conditions.html\" target=\"_blank\">Seite Rechtliches</a>.",
+    "id": 844,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "creation",
+    "value": "Création",
+    "id": 781,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "creation",
+    "value": "Creation",
+    "id": 780,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "creation",
+    "value": "Erstellung",
+    "id": 782,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "creation",
+    "value": "Creazione",
+    "id": 783,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "creation",
+    "value": "Erstellung",
+    "id": 784,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "custodian",
+    "value": "Custode",
+    "id": 917,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "custodian",
+    "value": "Custodian",
+    "id": 914,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "custodian",
+    "value": "Verwalter",
+    "id": 918,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "custodian",
+    "value": "Dépositaire",
+    "id": 915,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "custodian",
+    "value": "Verwalter",
+    "id": 916,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "dataset",
+    "value": "Datensatz",
+    "id": 845,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "dataset",
+    "value": "Jeu de données",
+    "id": 842,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "dataset",
+    "value": "Dataset",
+    "id": 841,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "dataset",
+    "value": "Datensatz",
+    "id": 843,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "dataset",
+    "value": "Insieme di dati",
+    "id": 844,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "distributor",
+    "value": "Verteiler",
+    "id": 973,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "distributor",
+    "value": "Distributore",
+    "id": 972,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "distributor",
+    "value": "Distributeur",
+    "id": 970,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "distributor",
+    "value": "Distributor",
+    "id": 969,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "distributor",
+    "value": "Verteiler",
+    "id": 971,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "downloadRecord",
+    "value": "Télécharger la métadonnée",
+    "id": 637,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "downloadRecord",
+    "value": "Scarica i metadati",
+    "id": 636,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "downloadRecord",
+    "value": "Metadaten herunterladen",
+    "id": 635,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "downloadRecord",
+    "value": "Metadaten herunterladen",
+    "id": 638,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "downloadRecord",
+    "value": "Download metadata",
+    "id": 639,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "download-resource",
+    "value": "Herunterladen",
+    "id": 859,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "download-resource",
+    "value": "Télécharger",
+    "id": 858,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "download-resource",
+    "value": "Herunterladen",
+    "id": 856,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "download-resource",
+    "value": "Scaricare",
+    "id": 857,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "download-resource",
+    "value": "Download",
+    "id": 860,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "editor",
+    "value": "Éditeur",
+    "id": 994,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "editor",
+    "value": "Editore",
+    "id": 996,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "editor",
+    "value": "Editor",
+    "id": 995,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "editor",
+    "value": "Editor",
+    "id": 997,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "editor",
+    "value": "Editor",
+    "id": 993,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "export-md-GM03",
+    "value": "Export Metadaten (XML GM03)",
+    "id": 853,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "export-md-GM03",
+    "value": "Export métadonnée (XML GM03)",
+    "id": 852,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "export-md-GM03",
+    "value": "Esportazione metadati (XML GM03)",
+    "id": 851,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "export-md-GM03",
+    "value": "Export Metadaten (XML GM03)",
+    "id": 850,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "export-md-GM03",
+    "value": "Export metadata (XML GM03)",
+    "id": 854,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "export-md-MEF",
+    "value": "Export métadonnée MEF (ZIP)",
+    "id": 867,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "export-md-MEF",
+    "value": "Export Metadaten MEF (ZIP)",
+    "id": 865,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "export-md-MEF",
+    "value": "Esportazione metadati MEF (ZIP)",
+    "id": 866,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "export-md-MEF",
+    "value": "Export metadata MEF (ZIP)",
+    "id": 869,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "export-md-MEF",
+    "value": "Export Metadaten MEF (ZIP)",
+    "id": 868,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "export-md-PDF",
+    "value": "Export Metadaten (PDF)",
+    "id": 873,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "export-md-PDF",
+    "value": "Export Metadaten (PDF)",
+    "id": 870,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "export-md-PDF",
+    "value": "Esportazione metadati (PDF)",
+    "id": 871,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "export-md-PDF",
+    "value": "Export métadonnée (PDF)",
+    "id": 872,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "export-md-PDF",
+    "value": "Export metadata (PDF)",
+    "id": 874,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "export-md-XMLDCATAP",
+    "value": "Export metadata (XML DCAT AP)",
+    "id": 948,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "export-md-XMLDCATAP",
+    "value": "Export metadata (XML DCAT AP)",
+    "id": 949,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "export-md-XMLDCATAP",
+    "value": "Export Metadaten (XML DCAT AP)",
+    "id": 950,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "export-md-XMLDCATAP",
+    "value": "Esportazione metadati (XML DCAT AP)",
+    "id": 951,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "export-md-XMLDCATAP",
+    "value": "Export Metadaten (XML DCAT AP)",
+    "id": 952,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "export-md-XMLeCH-0271",
+    "value": "Export Metadaten (XML eCH-0271)",
+    "id": 947,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "export-md-XMLeCH-0271",
+    "value": "Esportazione metadati (XML eCH-0271)",
+    "id": 946,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "export-md-XMLeCH-0271",
+    "value": "Export Metadaten (XML eCH-0271)",
+    "id": 945,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "export-md-XMLeCH-0271",
+    "value": "Export metadata (XML eCH-0271)",
+    "id": 943,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "export-md-XMLeCH-0271",
+    "value": "Export metadata (XML eCH-0271)",
+    "id": 944,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "export-md-XMLISO19139",
+    "value": "Export metadata (XML ISO19139)",
+    "id": 871,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "export-md-XMLISO19139",
+    "value": "Export métadonnée (XML ISO19139)",
+    "id": 869,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "export-md-XMLISO19139",
+    "value": "Esportazione metadati (XML ISO19139)",
+    "id": 868,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "export-md-XMLISO19139",
+    "value": "Export Metadaten (XML ISO19139)",
+    "id": 867,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "export-md-XMLISO19139",
+    "value": "Export Metadaten (XML ISO19139)",
+    "id": 870,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "facet-cl_topic",
+    "value": "Thème",
+    "id": 855,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "facet-cl_topic",
+    "value": "Topic",
+    "id": 854,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "facet-cl_topic",
+    "value": "Thema",
+    "id": 856,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "facet-cl_topic",
+    "value": "Tema",
+    "id": 857,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "facet-cl_topic",
+    "value": "Tema",
+    "id": 858,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "facet-groupOwner",
+    "value": "Organisationen",
+    "id": 740,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "facet-groupOwner",
+    "value": "Organizzazioni",
+    "id": 741,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "facet-groupOwner",
+    "value": "Organisations",
+    "id": 742,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "facet-groupOwner",
+    "value": "Organisationen",
+    "id": 743,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "facet-groupOwner",
+    "value": "Organisations",
+    "id": 744,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "facet-resolutionDistance",
+    "value": "Risoluzione",
+    "id": 751,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "facet-resolutionDistance",
+    "value": "Auflösung",
+    "id": 750,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "facet-resolutionDistance",
+    "value": "Résolution",
+    "id": 752,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "facet-resolutionDistance",
+    "value": "Auflösung",
+    "id": 753,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "facet-resolutionDistance",
+    "value": "Resolution",
+    "id": 754,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "focusOn",
+    "value": "Suchen mit",
+    "id": 842,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "focusOn",
+    "value": "Ricerca con",
+    "id": 843,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "focusOn",
+    "value": "Suchen mit",
+    "id": 844,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "focusOn",
+    "value": "Rechercher avec",
+    "id": 841,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "focusOn",
+    "value": "Search with",
+    "id": 840,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "funder",
+    "value": "Investisseur",
+    "id": 1015,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "funder",
+    "value": "Funder",
+    "id": 1014,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "funder",
+    "value": "Investor",
+    "id": 1018,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "funder",
+    "value": "Finanziatore",
+    "id": 1017,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "funder",
+    "value": "Investor",
+    "id": 1016,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "gmd:representationType",
+    "value": "Tipo di rappresentazione",
+    "id": 781,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "gmd:representationType",
+    "value": "Darstellungsart",
+    "id": 783,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "gmd:representationType",
+    "value": "Type de représentation",
+    "id": 782,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "gmd:representationType",
+    "value": "Representation type",
+    "id": 784,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "gmd:representationType",
+    "value": "Darstellungsart",
+    "id": 780,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "lastRecords",
+    "value": "Zuletzt geändert",
+    "id": 640,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "lastRecords",
+    "value": "Last modified",
+    "id": 644,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "lastRecords",
+    "value": "Ultima modifica",
+    "id": 641,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "lastRecords",
+    "value": "Dernière modification",
+    "id": 642,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "lastRecords",
+    "value": "Zuletzt geändert",
+    "id": 643,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "map",
+    "value": "Karte",
+    "id": 648,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "map",
+    "value": "Karte",
+    "id": 645,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "map",
+    "value": "Carta",
+    "id": 646,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "map",
+    "value": "Carte",
+    "id": 647,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "map",
+    "value": "Map",
+    "id": 649,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "mediator",
+    "value": "Médiateur",
+    "id": 998,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "mediator",
+    "value": "Mediator",
+    "id": 999,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "mediator",
+    "value": "Mediatore",
+    "id": 1000,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "mediator",
+    "value": "Mediator",
+    "id": 1001,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "mediator",
+    "value": "Mediator",
+    "id": 997,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "model",
+    "value": "Data model",
+    "id": 846,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "model",
+    "value": "Modèle de données",
+    "id": 847,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "model",
+    "value": "Datenmodell",
+    "id": 848,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "model",
+    "value": "Modello di dati",
+    "id": 849,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "model",
+    "value": "Datenmodell",
+    "id": 850,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "moreLikeType",
+    "value": "Similaire",
+    "id": 933,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "moreLikeType",
+    "value": "Similar",
+    "id": 932,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "moreLikeType",
+    "value": "Ähnlicher",
+    "id": 936,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "moreLikeType",
+    "value": "Similar",
+    "id": 935,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "moreLikeType",
+    "value": "Ähnlicher",
+    "id": 934,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "noLayersFound",
+    "value": "Aucune couche",
+    "id": 859,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "noLayersFound",
+    "value": "No layers found",
+    "id": 858,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "noLayersFound",
+    "value": "Keine Layer gefunden",
+    "id": 862,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "noLayersFound",
+    "value": "Nessun strato trovato",
+    "id": 861,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "noLayersFound",
+    "value": "Keine Layer gefunden",
+    "id": 860,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "originator",
+    "value": "Urheber",
+    "id": 883,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "originator",
+    "value": "Originatore",
+    "id": 882,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "originator",
+    "value": "Originator",
+    "id": 879,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "originator",
+    "value": "Urheber",
+    "id": 881,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "originator",
+    "value": "Organisateur",
+    "id": 880,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "owner",
+    "value": "Owner",
+    "id": 919,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "owner",
+    "value": "Eigentümer",
+    "id": 921,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "owner",
+    "value": "Eigentümer",
+    "id": 923,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "owner",
+    "value": "Proprietario",
+    "id": 922,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "owner",
+    "value": "Propriétaire",
+    "id": 920,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "planningCadastre",
+    "value": "E Raumplanung, Grundstückskataster",
+    "id": 855,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "planningCadastre",
+    "value": "E Raumplanung, Grundstückskataster",
+    "id": 853,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "planningCadastre",
+    "value": "E Développement territorial, cadastre foncier",
+    "id": 852,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "planningCadastre",
+    "value": "E Spatial Planning, Cadastre",
+    "id": 851,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "planningCadastre",
+    "value": "E Pianificazione territoriale, catasto fondiario",
+    "id": 854,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "planningCadastre_Planning",
+    "value": "E1 Raumplanung, Raumentwicklung",
+    "id": 859,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "planningCadastre_Planning",
+    "value": "E1 Spatial Planning, Spatial Development",
+    "id": 857,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "planningCadastre_Planning",
+    "value": "E1 Développement territorial",
+    "id": 858,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "planningCadastre_Planning",
+    "value": "E1 Pianificazione e sviluppo territoriale",
+    "id": 860,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "planningCadastre_Planning",
+    "value": "E1 Raumplanung, Raumentwicklung",
+    "id": 861,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "pointOfContact",
+    "value": "Point de contact",
+    "id": 1007,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "pointOfContact",
+    "value": "Ansprechpartner",
+    "id": 1010,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "pointOfContact",
+    "value": "Punto di contatto",
+    "id": 1009,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "pointOfContact",
+    "value": "Ansprechpartner",
+    "id": 1008,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "pointOfContact",
+    "value": "Point of contact",
+    "id": 1006,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "principalInvestigator",
+    "value": "Projektleiter",
+    "id": 880,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "principalInvestigator",
+    "value": "Principal investigator",
+    "id": 876,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "principalInvestigator",
+    "value": "Auteur principal de la recherche",
+    "id": 877,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "principalInvestigator",
+    "value": "Projektleiter",
+    "id": 878,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "principalInvestigator",
+    "value": "Ricercatore principale",
+    "id": 879,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "processor",
+    "value": "Processor",
+    "id": 881,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "processor",
+    "value": "Processore",
+    "id": 884,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "processor",
+    "value": "Bearbeiter",
+    "id": 883,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "processor",
+    "value": "Auteur du traitement",
+    "id": 882,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "processor",
+    "value": "Bearbeiter",
+    "id": 885,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "publication",
+    "value": "Publication",
+    "id": 785,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "publication",
+    "value": "Publication",
+    "id": 786,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "publication",
+    "value": "Publikation",
+    "id": 787,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "publication",
+    "value": "Pubblicazione",
+    "id": 788,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "publication",
+    "value": "Publikation",
+    "id": 789,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "publisher",
+    "value": "Responsable de la publication",
+    "id": 974,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "publisher",
+    "value": "Herausgeber",
+    "id": 975,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "publisher",
+    "value": "Editore",
+    "id": 976,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "publisher",
+    "value": "Herausgeber",
+    "id": 977,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "publisher",
+    "value": "Publisher",
+    "id": 973,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "resourceProvider",
+    "value": "Anbieter",
+    "id": 913,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "resourceProvider",
+    "value": "Fournisseur",
+    "id": 910,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "resourceProvider",
+    "value": "Resource provider",
+    "id": 909,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "resourceProvider",
+    "value": "Fornitore di risorse",
+    "id": 912,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "resourceProvider",
+    "value": "Anbieter",
+    "id": 911,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "revision",
+    "value": "Überarbeitung",
+    "id": 792,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "revision",
+    "value": "Révision",
+    "id": 791,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "revision",
+    "value": "Überarbeitung",
+    "id": 794,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "revision",
+    "value": "Revisione",
+    "id": 793,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "revision",
+    "value": "Revision",
+    "id": 790,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "rightsHolder",
+    "value": "Rechtsinhaber",
+    "id": 1008,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "rightsHolder",
+    "value": "Rights holder",
+    "id": 804,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "rightsHolder",
+    "value": "Détenteur des droits",
+    "id": 805,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "rightsHolder",
+    "value": "Rechtsinhaber",
+    "id": 806,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "rightsHolder",
+    "value": "Titolare dei diritti",
+    "id": 807,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "service",
+    "value": "Service",
+    "id": 847,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "service",
+    "value": "Service",
+    "id": 848,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "service",
+    "value": "Dienst",
+    "id": 849,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "service",
+    "value": "Servizio",
+    "id": 850,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "service",
+    "value": "Dienst",
+    "id": 851,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "shareOn",
+    "value": "Teilen und kommentieren",
+    "id": 646,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "shareOn",
+    "value": "Share and comment",
+    "id": 650,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "shareOn",
+    "value": "Teilen und kommentieren",
+    "id": 649,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "shareOn",
+    "value": "Partager et commenter",
+    "id": 648,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "shareOn",
+    "value": "Condividere e commentare",
+    "id": 647,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "stakeholder",
+    "value": "Parte interessata",
+    "id": 1019,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "stakeholder",
+    "value": "Stakeholder",
+    "id": 1016,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "stakeholder",
+    "value": "Stakeholder",
+    "id": 1018,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "stakeholder",
+    "value": "Partie prenante",
+    "id": 1017,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "stakeholder",
+    "value": "Stakeholder",
+    "id": 1020,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "testGeocatLink",
+    "value": "Passa a geocat.ch",
+    "id": 885,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "testGeocatLink",
+    "value": "Wechseln Sie zu geocat.ch",
+    "id": 884,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "testGeocatLink",
+    "value": "Basculer vers geocat.ch",
+    "id": 883,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "testGeocatLink",
+    "value": "Switch to geocat.ch",
+    "id": 882,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "testGeocatLink",
+    "value": "Probieren Sie das neue geocat.ch",
+    "id": 886,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "testGeocatLinkTooltip",
+    "value": "Testen Sie die neue Benutzeroberfläche von geocat.ch",
+    "id": 891,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "testGeocatLinkTooltip",
+    "value": "Prova la nuova interfaccia utente di geocat.ch",
+    "id": 890,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "testGeocatLinkTooltip",
+    "value": "Testen Sie die neue Benutzeroberfläche von geocat.ch",
+    "id": 889,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "testGeocatLinkTooltip",
+    "value": "Essayez la nouvelle interface utilisateur de geocat.ch",
+    "id": 888,
+    "langId": "fre"
+  },
+  {
+    "fieldName": "testGeocatLinkTooltip",
+    "value": "Try out the new geocat.ch user interface",
+    "id": 887,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "user",
+    "value": "Nutzer",
+    "id": 920,
+    "langId": "roh"
+  },
+  {
+    "fieldName": "user",
+    "value": "Nutzer",
+    "id": 918,
+    "langId": "ger"
+  },
+  {
+    "fieldName": "user",
+    "value": "Utente",
+    "id": 919,
+    "langId": "ita"
+  },
+  {
+    "fieldName": "user",
+    "value": "User",
+    "id": 916,
+    "langId": "eng"
+  },
+  {
+    "fieldName": "user",
+    "value": "Utilisateur",
+    "id": 917,
+    "langId": "fre"
+  }
+]

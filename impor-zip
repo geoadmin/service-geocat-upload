@@ -1,0 +1,35 @@
+import os
+import zipfile
+from pathlib import Path
+from tqdm import tqdm  # pip install tqdm
+
+def zip_folders_with_progress(root_path):
+    """
+    Version avec barre de progression
+    """
+    root_dir = Path(root_path)
+    folders = [f for f in root_dir.iterdir() if f.is_dir()]
+    
+    print(f"📦 Compression de {len(folders)} dossiers...")
+    
+    for folder in tqdm(folders, desc="Dossiers compressés"):
+        zip_filename = folder.with_suffix('.zip')
+        
+        try:
+            with zipfile.ZipFile(zip_filename, 'w', zipfile.ZIP_DEFLATED) as zipf:
+                # Compter les fichiers pour la sous-barre de progression
+                files = list(folder.rglob('*'))
+                file_count = len([f for f in files if f.is_file()])
+                
+                for file_path in tqdm(files, desc=folder.name, leave=False, total=file_count):
+                    if file_path.is_file():
+                        arcname = file_path.relative_to(folder.parent)
+                        zipf.write(file_path, arcname)
+                        
+        except Exception as e:
+            print(f"\n❌ Erreur avec {folder.name}: {e}")
+
+# Utilisation
+if __name__ == "__main__":
+    target_path = r"C:\Users\U80877505\Downloads\geocat.ch-2025-10-01T141049"
+    zip_folders_with_progress(target_path)

@@ -1,0 +1,467 @@
+{
+  "mods": {
+    "search": {
+      "facetConfig": {
+        "resourceType": {
+          "terms": {
+            "field": "resourceType",
+            "size": 10,
+            "include": [
+              "dataset",
+              "service",
+              "model"
+            ]
+          }
+        },
+        "groupOwner": {
+          "terms": {
+            "field": "groupOwner",
+            "size": 300,
+            "include": ".*",
+            "order": {
+              "_key": "asc"
+            }
+          },
+          "meta": {
+            "orderByTranslation": true,
+            "displayFilter": true,
+            "filterByTranslation": true,
+            "collapsed": true
+          }
+        },
+        "cl_topic.key": {
+          "terms": {
+            "field": "cl_topic.key",
+            "include": "imageryBaseMapsEarthCover|location|elevation|boundaries|planningCadastre|geoscientificInformation|biota|oceans|inlandWaters|climatologyMeteorologyAtmosphere|environment|society|health|structure|transportation|utilitiesCommunication|intelligenceMilitary|farming|economy",
+            "order": {
+              "_key": "asc"
+            }
+          },
+          "meta": {
+            "orderByTranslation": true,
+            "displayFilter": true,
+            "filterByTranslation": true,
+            "collapsed": true
+          }
+        },
+        "tag": {
+          "terms": {
+            "field": "tag.${aggLang}",
+            "include": ".*"
+          },
+          "meta": {
+            "displayFilter": true,
+            "caseInsensitiveInclude": true,
+            "collapsed": true
+          }
+        },
+        "cl_spatialRepresentationType.key": {
+          "terms": {
+            "field": "cl_spatialRepresentationType.key",
+            "size": 10
+          },
+          "meta": {
+            "collapsed": true
+          }
+        },
+        "format": {
+          "terms": {
+            "field": "format",
+            "include": ".*"
+          },
+          "meta": {
+            "collapsed": true
+          }
+        },
+        "resolutionScaleDenominator": {
+          "histogram": {
+            "field": "resolutionScaleDenominator",
+            "interval": 10000,
+            "keyed": true,
+            "min_doc_count": 1
+          },
+          "meta": {
+            "collapsed": true
+          }
+        },
+        "resolutionDistance": {
+          "terms": {
+            "field": "resolutionDistance",
+            "include": "([0-9]+|[0-9]+[.][0-9]+) (mm|cm|m|km)"
+          },
+          "meta": {
+            "collapsed": true
+          }
+        },
+        "cl_maintenanceAndUpdateFrequency.key": {
+          "terms": {
+            "field": "cl_maintenanceAndUpdateFrequency.key",
+            "size": 12,
+            "include": "continual|daily|weekly|fortnightly|monthly|quartely|biannually|annually|asNeeded|irregular|notPlanned|unknown"
+          },
+          "meta": {
+            "collapsed": true
+          }
+        },
+        "valid": {
+          "terms": {
+            "field": "valid",
+            "size": 10
+          },
+          "meta": {
+            "userHasRole": "isAdministrator",
+            "collapsed": true
+          }
+        },
+        "isHarvested": {
+          "terms": {
+            "field": "isHarvested",
+            "size": 2
+          },
+          "meta": {
+            "userHasRole": "isAdministrator",
+            "collapsed": true
+          }
+        },
+        "isPublishedToAll": {
+          "terms": {
+            "field": "isPublishedToAll",
+            "size": 2
+          },
+          "meta": {
+            "userHasRole": "isAdministrator",
+            "collapsed": true
+          }
+        },
+        "extentDescriptionObject": {
+          "terms": {
+            "field": "extentDescriptionObject",
+            "size": 160,
+            "include": ".*",
+            "order": {
+              "_key": "asc"
+            }
+          },
+          "meta": {
+            "orderByTranslation": true,
+            "displayFilter": true,
+            "filterByTranslation": true,
+            "collapsed": true
+          }
+        }
+      },
+      "sortbyValues": [
+        {
+          "sortBy": "relevance",
+          "sortOrder": ""
+        },
+        {
+          "sortBy": "dateStamp",
+          "sortOrder": "desc"
+        },
+        {
+          "sortBy": "createDate",
+          "sortOrder": "desc"
+        },
+        {
+          "sortBy": "resourceTitleObject.default.keyword",
+          "sortOrder": ""
+        },
+        {
+          "sortBy": "popularity",
+          "sortOrder": "desc"
+        }
+      ],
+      "usersearches": {
+        "enabled": false,
+        "includePortals": false,
+        "displayFeaturedSearchesPanel": false
+      },
+      "searchMapPlacement": "facets",
+      "searchResultContact": "OrgForResource",
+      "facetTabField": "resourceType",
+      "downloadFormatter": [
+        {
+          "label": "export-md-MEF",
+          "url": "/formatters/zip?withRelated=false",
+          "class": "fa-file-zip-o"
+        },
+        {
+          "label": "export-md-PDF",
+          "url": "/formatters/xsl-view?output=pdf&language=${lang}",
+          "class": "fa-file-pdf-o"
+        },
+        {
+          "label": "export-md-XMLeCH-0271",
+          "url": "/formatters/xml",
+          "class": "fa-file-code-o"
+        },
+        {
+          "label": "export-md-XMLDCATAP",
+          "url": "/formatters/eu-dcat-ap?output=xml",
+          "class": "fa-file-code-o"
+        }
+      ]
+    },
+    "recordview": {
+      "distributionConfig": {
+        "layout": "",
+        "sections": [
+          {
+            "types": "onlines",
+            "filter": "protocol:OGC:.*|ESRI:.*|atom.*",
+            "title": "API"
+          },
+          {
+            "types": "onlines",
+            "filter": "protocol:.*DOWNLOAD.*|DB:.*|FILE:.*",
+            "title": "download-resource"
+          },
+          {
+            "types": "onlines",
+            "filter": "function:legend",
+            "title": "mapLegend"
+          },
+          {
+            "types": "onlines",
+            "filter": "function:featureCatalogue",
+            "title": "featureCatalog"
+          },
+          {
+            "types": "onlines",
+            "filter": "function:dataQualityReport",
+            "title": "quality"
+          },
+          {
+            "types": "onlines",
+            "filter": "-protocol:OGC:.*|ESRI:.*|atom.*|.*DOWNLOAD.*|DB:.*|FILE:.*",
+            "title": "links"
+          }
+        ]
+      },
+      "mainThesaurus": []
+    },
+    "home": {
+      "facetConfig": {
+        "cl_topic.key": {
+          "terms": {
+            "field": "cl_topic.key",
+            "size": 80,
+            "include": "imageryBaseMapsEarthCover|location|elevation|boundaries|planningCadastre|geoscientificInformation|biota|oceans|inlandWaters|climatologyMeteorologyAtmosphere|environment|society|health|structure|transportation|utilitiesCommunication|intelligenceMilitary|farming|economy"
+          },
+          "meta": {
+            "orderByTranslation": true,
+            "filterByTranslation": true
+          }
+        },
+        "groupOwner": {
+          "terms": {
+            "field": "groupOwner",
+            "size": 80,
+            "exclude": [
+              "-1",
+              "0",
+              "17",
+              "42",
+              "55"
+            ]
+          },
+          "meta": {
+            "orderByTranslation": true,
+            "displayFilter": true
+          }
+        },
+        "resourceType": {
+          "terms": {
+            "field": "resourceType",
+            "size": 10,
+            "include": [
+              "dataset",
+              "service",
+              "model"
+            ]
+          }
+        }
+      },
+      "showMosaic": false
+    },
+    "header": {
+      "showPortalSwitcher": false,
+      "languages": {
+        "ger": "Deutsch",
+        "fre": "Français",
+        "ita": "Italiano",
+        "eng": "English"
+      }
+    },
+    "map": {
+      "appUrl": "../../{{node}}/{{lang}}/catalog.search#/map?tool=addLayers",
+      "disabledTools": {
+        "processes": true,
+        "addLayers": false,
+        "projectionSwitcher": false,
+        "layers": false,
+        "legend": false,
+        "filter": true,
+        "contexts": true,
+        "print": true,
+        "mInteraction": false,
+        "graticule": true,
+        "mousePosition": true,
+        "syncAllLayers": true,
+        "drawVector": false
+      },
+      "autoFitOnLayer": true,
+      "projection": "EPSG:2056"
+    },
+    "editor": {
+      "enabled": true,
+      "facetConfig": {
+        "resourceType": {
+          "terms": {
+            "field": "resourceType"
+          },
+          "meta": {
+            "decorator": {
+              "type": "icon",
+              "prefix": "fa fa-fw gn-icon-"
+            }
+          }
+        },
+        "groupOwner": {
+          "terms": {
+            "field": "groupOwner",
+            "size": 150,
+            "include": ".*",
+            "order": {
+              "_key": "asc"
+            }
+          },
+          "meta": {
+            "orderByTranslation": true,
+            "displayFilter": true,
+            "filterByTranslation": true,
+            "collapsed": true
+          }
+        },
+        "cl_hierarchyLevel.key": {
+          "terms": {
+            "field": "cl_hierarchyLevel.key",
+            "size": 20,
+            "include": "dataset|service.*|basic.*",
+            "order": {
+              "_key": "asc"
+            }
+          }
+        },
+        "mdStatus": {
+          "terms": {
+            "field": "statusWorkflow",
+            "size": 20
+          },
+          "meta": {
+            "field": "statusWorkflow"
+          }
+        },
+        "cl_status.key": {
+          "terms": {
+            "field": "cl_status.key",
+            "size": 15
+          }
+        },
+        "valid": {
+          "terms": {
+            "field": "valid",
+            "size": 10
+          }
+        },
+        "valid_inspire": {
+          "terms": {
+            "field": "valid_inspire",
+            "size": 10
+          },
+          "meta": {
+            "collapsed": true
+          }
+        },
+        "recordOwner": {
+          "terms": {
+            "field": "recordOwner",
+            "size": 5,
+            "include": ".*"
+          },
+          "meta": {
+            "collapsed": true
+          }
+        },
+        "isPublishedToAll": {
+          "terms": {
+            "field": "isPublishedToAll",
+            "size": 2
+          },
+          "meta": {
+            "decorator": {
+              "type": "icon",
+              "prefix": "fa fa-fw ",
+              "map": {
+                "false": "fa-lock",
+                "true": "fa-unlock"
+              }
+            }
+          }
+        },
+        "groupPublishedId": {
+          "terms": {
+            "field": "groupPublishedId",
+            "size": 10
+          },
+          "meta": {
+            "collapsed": true
+          }
+        },
+        "documentStandard": {
+          "terms": {
+            "field": "documentStandard",
+            "size": 10
+          },
+          "meta": {
+            "collapsed": true
+          }
+        },
+        "isHarvested": {
+          "terms": {
+            "field": "isHarvested",
+            "size": 2
+          },
+          "meta": {
+            "collapsed": true,
+            "decorator": {
+              "type": "icon",
+              "prefix": "fa fa-fw ",
+              "map": {
+                "false": "fa-folder",
+                "true": "fa-cloud"
+              }
+            }
+          }
+        },
+        "isTemplate": {
+          "terms": {
+            "field": "isTemplate",
+            "size": 5
+          },
+          "meta": {
+            "decorator": {
+              "type": "icon",
+              "prefix": "fa fa-fw ",
+              "map": {
+                "n": "fa-file-text",
+                "y": "fa-file"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

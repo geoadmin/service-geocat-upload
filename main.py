@@ -22,7 +22,9 @@ def main():
             PARAMETER_PUBLICATION,
             UPDATE_DATE_STAMP,
             PROXY_HTTP,
-            PROXY_HTTPS
+            PROXY_HTTPS,
+            TRANSFER_OWNERSHIP,
+            API_URLS['PROD']
         )
         print("Upload completed.")
     except Exception as e:

@@ -1,0 +1,26 @@
+import json
+from pathlib import Path
+
+def clean_translations(input_file, output_file):
+    """Remove $$hashKey from translations JSON."""
+    with open(input_file, 'r', encoding='utf-8') as f:
+        translations = json.load(f)
+    
+    # Remove $$hashKey from each translation
+    cleaned_translations = []
+    for trans in translations:
+        if isinstance(trans, dict):
+            cleaned_trans = {k: v for k, v in trans.items() if k != '$$hashKey'}
+            cleaned_translations.append(cleaned_trans)
+        else:
+            cleaned_translations.append(trans)
+    
+    # Save cleaned version
+    with open(output_file, 'w', encoding='utf-8') as f:
+        json.dump(cleaned_translations, f, ensure_ascii=False, indent=2)
+    
+    print(f"✅ Cleaned {len(cleaned_translations)} translations")
+    print(f"📄 Saved to: {output_file}")
+
+if __name__ == '__main__':
+    clean_translations('ui_translation.json', 'ui_translation_clean.json')
